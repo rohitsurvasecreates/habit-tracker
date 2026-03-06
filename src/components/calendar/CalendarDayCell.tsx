@@ -42,15 +42,10 @@ export function CalendarDayCell({
           today && "ring-2 ring-primary ring-offset-1"
         )}
       >
-        <span
-          className={cn(
-            "block text-xs font-medium w-6 h-6 flex items-center justify-center rounded-full mb-1",
-            today && "bg-primary text-primary-foreground"
-          )}
-        >
+        <span className="block text-xs font-medium font-mono leading-none mb-1">
           {date.getDate()}
         </span>
-        <div className="flex flex-wrap gap-0.5">
+        <div className="absolute bottom-1.5 left-1.5 flex flex-wrap gap-0.5">
           {visibleHabits.slice(0, MAX_DOTS).map((habit) => (
             <HabitDot key={habit.id} color={habit.color} label={habit.name} />
           ))}
