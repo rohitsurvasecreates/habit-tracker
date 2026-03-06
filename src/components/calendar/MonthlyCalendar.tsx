@@ -39,7 +39,7 @@ export function MonthlyCalendar({
         {WEEKDAYS.map((d) => (
           <div
             key={d}
-            className="text-center text-xs font-medium text-muted-foreground py-1"
+            className="text-center text-xs font-medium font-mono uppercase text-muted-foreground py-1"
           >
             {d}
           </div>

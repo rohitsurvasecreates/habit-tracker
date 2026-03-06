@@ -16,7 +16,7 @@ export function HabitDot({ color, label }: HabitDotProps) {
     <Tooltip>
       <TooltipTrigger asChild>
         <span
-          className="inline-block w-2.5 h-2.5 rounded-full flex-shrink-0"
+          className="inline-block w-1.5 h-1.5 rounded-full flex-shrink-0"
           style={{ backgroundColor: color }}
           aria-label={label}
         />
